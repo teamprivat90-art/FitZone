@@ -1,1 +1,0 @@
-Alle Dateien ins bestehende GitHub-Repository hochladen. Videos benötigen Internet; 8 Kapitel eines BHF-Videos, übrige Übungen mit Text. Lokale Profile sind keine sicheren Online-Konten.
