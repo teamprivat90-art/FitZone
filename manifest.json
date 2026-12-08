@@ -1,0 +1,1 @@
+{"name": "FitZone 6.0 ULTRA", "short_name": "FitZone", "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#0b0d0e", "theme_color": "#0b0d0e", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
